@@ -43,6 +43,16 @@ I aim to build AI systems that turn diverse evidence into well-grounded decision
 
 # 📝 Publications 
 
+<div class='paper-box'><div class='paper-box-image'><div><img src='images/SuperGlance.png' alt="SuperGlance overview and benchmark results" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[**SuperGlance: Driving at a Glance with a Vision-Language Model**](https://arxiv.org/pdf/2611.19138)
+
+Jieyuan Pei, Xin Yan, **Mingwei Xu**, Haiyi Zhang, Siyu Zou, Zhangyi Hu, Zhuoxuan Li, Yuguang Yang, Rongjunchen Zhang, Cheng Chi, Hui Xiong, Yan Wang \| <a href="https://arxiv.org/abs/2611.19138"><i class="ai ai-fw ai-arxiv" aria-hidden="true"></i> arXiv</a> \| <a href="https://github.com/GuobaPei/SuperGlance"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a> \| <a href="https://guobapei.github.io/SuperGlance/"><i class="fas fa-fw fa-external-link-alt" aria-hidden="true"></i> Website</a>
+
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><img src='images/PlugAndPlayVerifier.png' alt="Plug-and-Play Verifier overview" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
