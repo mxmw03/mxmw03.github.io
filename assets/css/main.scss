@@ -87,6 +87,32 @@
 
 }
 
+@media (hover: hover) and (pointer: fine) {
+    .paper-box:hover {
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.09);
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+        .paper-box {
+            transition: transform 180ms ease-out, box-shadow 180ms ease-out;
+        }
+
+        .paper-box:hover {
+            transform: translateY(-4px);
+        }
+
+        /* Keep the original bottom edge inside the hover area after lifting. */
+        .paper-box:hover::after {
+            content: "";
+            position: absolute;
+            top: 100%;
+            left: 0;
+            right: 0;
+            height: 4px;
+        }
+    }
+}
+
 $scroll_offset : 2em;
 h1:before, .anchor:before { 
     content: ''; 
