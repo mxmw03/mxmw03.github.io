@@ -78,7 +78,7 @@ Jieyuan Pei, Meiyi Lu, Sining Ang, Yubo Zhao, Zhangyi Hu, **Mingwei Xu**, Haokai
 
 [**Do Large Language Models Suffer from Cognitive Overload? A Benchmark and Orchestration Framework**](https://doi.org/10.1007/978-981-92-3557-5_2)
 
-*ICIC 2026 (CCF-C)*
+*ICIC 2026*
 
 
 Binghao Tu, Zengyi Yu, Sheng Jin, Yao Zhang, **Mingwei Xu**, Mingzi Zhang, Yilin Jiang, Xiaoqing Zhang, Jidong Weng, Xiaoyang Han \| <a href="https://doi.org/10.1007/978-981-92-3557-5_2"><i class="fas fa-fw fa-external-link-alt" aria-hidden="true"></i> Paper</a> \| <a href="https://cogniload.github.io/"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a>
@@ -91,7 +91,7 @@ Binghao Tu, Zengyi Yu, Sheng Jin, Yao Zhang, **Mingwei Xu**, Mingzi Zhang, Yilin
 
 [**Improving Reasoning Ability via Asynchronous On-Policy Self-Distillation under Positive Rollouts**](https://arxiv.org/pdf/2605.06650)
 
-*ICONIP 2026 (CCF-C)*
+*ICONIP 2026*
 
 **Mingwei Xu**, Hao Fang \| <a href="https://arxiv.org/abs/2605.06650"><i class="ai ai-fw ai-arxiv" aria-hidden="true"></i> arXiv</a> \| <a href="https://github.com/momo1443/colm2026-POPO"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a>
 
@@ -103,7 +103,7 @@ Binghao Tu, Zengyi Yu, Sheng Jin, Yao Zhang, **Mingwei Xu**, Mingzi Zhang, Yilin
 
 [**Do Joint Audio-Video Generation Models Understand Physics?**](https://arxiv.org/pdf/2605.07061)
 
-*NeurIPS 2026 (CCF-A)*
+*NeurIPS 2026*
 
 
 Zijun Cui, Xiulong Liu, Hao Fang, **Mingwei Xu**, Jiageng Liu，Zexin Xu，Weiguo Pian，Shijian Deng，Feiyu Du，Chenming Ge，Yapeng Tian \| <a href="https://arxiv.org/abs/2605.07061"><i class="ai ai-fw ai-arxiv" aria-hidden="true"></i> arXiv</a> \| <a href="https://zijuncui.com/AV-Phys/"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a>
