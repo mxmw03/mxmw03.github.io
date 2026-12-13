@@ -165,4 +165,5 @@ Jianhua Li, Hui Yang, **Mingwei Xu**, Yiman Wu，Xiaokai Shou，Zhihui Huang，Y
 - **Tools**: Git, Linux, Altium Designer, FSDP, vLLM, Adobe Illustrator, Latex, Github, Microsoft Office
 - **Platforms**: STM32, Raspberry Pi, Infineon TC264, Embedded Systems
 - **Languages**: Mandarin (native), English (fluent)
-- **Reviewer**: Conference on Language Modeling (COLM 2026); International Conference on Neural Information Processing (ICONIP 2026);International Conference on Artificial Intelligence in Education (AIED 2026).
+- **Reviewer**: <span style="display: inline-block; vertical-align: top;">COLM, ICONIP, AIED, NeurIPS — 2026<br />
+  ICLR, RSS, CVPR — 2027</span>
