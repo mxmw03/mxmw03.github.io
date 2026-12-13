@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Welcome to my homepage! 👋🏻 I am **Mingwei Xu**, an M.S. student in Electrical and Computer Engineering at the **University of Washington (UW)**. I am happy to be working with [Hao Fang](https://scholar.google.com/citations?user=hMD5ojgAAAAJ&hl=en), a postdoctoral researcher.
+Welcome to my homepage! 👋🏻 I am **Mingwei Xu**, an M.S. student in Electrical and Computer Engineering at the **University of Washington (UW)**. I am happy to be working with [Hao Fang](https://scholar.google.com/citations?user=hMD5ojgAAAAJ&hl=en).
 
 Before joining UW, I received my B.S. in Automation from **Zhejiang University of Technology**, where I was advised by [Prof. Fanghong Guo](https://scholar.google.com/citations?user=M-dHZGIAAAAJ&hl=en) and worked on automatic control, robotics, and hardware system design. I have also worked with [Prof. Yina Wei](https://scholar.google.com/citations?user=o6NB0FwAAAAJ&hl=en) at **Zhejiang Lab** on brain-inspired intelligence.
 
