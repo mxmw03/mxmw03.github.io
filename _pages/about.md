@@ -21,9 +21,7 @@ Welcome to my homepage! 👋🏻 I am **Mingwei Xu**, an M.S. student in Electri
 
 Before joining UW, I received my B.S. in Automation from **Zhejiang University of Technology**, where I was advised by [Prof. Fanghong Guo](https://scholar.google.com/citations?user=M-dHZGIAAAAJ&hl=en) and worked on automatic control, robotics, and hardware system design. I have also worked with [Prof. Yina Wei](https://scholar.google.com/citations?user=o6NB0FwAAAAJ&hl=en) at **Zhejiang Lab** on brain-inspired intelligence.
 
-I study how AI agents learn from feedback. My research combines **large language model post-training** and **reinforcement learning** to improve reasoning over many steps.
-
-My current work in **embodied AI** brings together **multimodal reasoning** and **world models**. I am also exploring **recursive self-improvement (RSI)**, particularly how agents can refine their own methods for learning from experience. My long-term goal is to build reliable agents that can act in the physical world and contribute to scientific discovery.
+My research aims to build **AI agents** that continually acquire new skills and refine their own learning strategies. My work on LLM post-training, reinforcement learning, and world models has led me to explore **continual learning** and **recursive self-improvement (RSI)**. I am especially interested in **embodied AI** and **agentic robotics**, as well as computer-use agents and AI for scientific discovery.
 
 <span style="color: red;">I am actively seeking 27 Fall PhD and internship opportunities!</span>
 
