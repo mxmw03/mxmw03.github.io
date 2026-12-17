@@ -27,6 +27,7 @@ My research aims to build **AI agents** that continually acquire new skills and 
 
 
 # 🔥 News
+- *2026.12* 🎉: *Plug-and-Play Verifier for Decoupling Process Reward in Stabilizing Long-Horizon Agentic Reasoning* is accepted by **ICLR 2027**.
 - *2026.11* 🎉: *HACI-I: Effects of a Human-AI Co-Intelligence Interaction Approach on Learning Outcomes, Metacognition and Higher-Order Thinking* is accepted by **AERA 2027 Annual Meeting**.
 - *2026.09* 🎉: *Do Joint Audio-Video Generation Models Understand Physics?* is accepted by **NeurIPS 2026**.
 - *2026.08* 🎉: *Improving Reasoning Ability via Asynchronous On-Policy Self-Distillation under Positive Rollouts* is accepted by **ICONIP 2026**.
@@ -55,6 +56,8 @@ Jieyuan Pei, Xin Yan, **Mingwei Xu**, Haiyi Zhang, Siyu Zou, Zhangyi Hu, Zhuoxua
 <div class='paper-box-text' markdown="1">
 
 [**Plug-and-Play Verifier for Decoupling Process Reward in Stabilizing Long-Horizon Agentic Reasoning**](https://arxiv.org/pdf/2611.10305)
+
+*ICLR 2027*
 
 **Mingwei Xu**, Jieyuan Pei, Binghao Tu, Hao Fang \| <a href="https://arxiv.org/abs/2611.10305"><i class="ai ai-fw ai-arxiv" aria-hidden="true"></i> arXiv</a> \| <a href="https://github.com/momo1443/plug-and-play-verification"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a>
 
