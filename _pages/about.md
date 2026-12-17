@@ -59,7 +59,7 @@ My research aims to build **AI agents** that continually acquire new skills and 
 
 [**Improving Reasoning Ability via Asynchronous On-Policy Self-Distillation under Positive Rollouts**](https://arxiv.org/pdf/2605.06650)
 
-*ICONIP 2026*
+*ICONIP 2026, ICML 2026 Workshop*
 
 **Mingwei Xu**, Hao Fang \| <a href="https://arxiv.org/abs/2605.06650"><i class="ai ai-fw ai-arxiv" aria-hidden="true"></i> arXiv</a> \| <a href="https://github.com/momo1443/colm2026-POPO"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a>
 
