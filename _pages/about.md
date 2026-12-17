@@ -42,16 +42,6 @@ My research aims to build **AI agents** that continually acquire new skills and 
 
 # 📝 Publications 
 
-<div class='paper-box'><div class='paper-box-image'><div><img src='images/SuperGlance.png' alt="SuperGlance overview and benchmark results" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[**SuperGlance: Driving at a Glance with a Vision-Language Model**](https://arxiv.org/pdf/2611.19138)
-
-Jieyuan Pei, Xin Yan, **Mingwei Xu**, Haiyi Zhang, Siyu Zou, Zhangyi Hu, Zhuoxuan Li, Yuguang Yang, Rongjunchen Zhang, Cheng Chi, Hui Xiong, Yan Wang \| <a href="https://arxiv.org/abs/2611.19138"><i class="ai ai-fw ai-arxiv" aria-hidden="true"></i> arXiv</a> \| <a href="https://github.com/GuobaPei/SuperGlance"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a> \| <a href="https://guobapei.github.io/SuperGlance/"><i class="fas fa-fw fa-external-link-alt" aria-hidden="true"></i> Website</a>
-
-</div>
-</div>
-
 <div class='paper-box'><div class='paper-box-image'><div><img src='images/PlugAndPlayVerifier.png' alt="Plug-and-Play Verifier overview" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -60,29 +50,6 @@ Jieyuan Pei, Xin Yan, **Mingwei Xu**, Haiyi Zhang, Siyu Zou, Zhangyi Hu, Zhuoxua
 *ICLR 2027*
 
 **Mingwei Xu**, Jieyuan Pei, Binghao Tu, Hao Fang \| <a href="https://arxiv.org/abs/2611.10305"><i class="ai ai-fw ai-arxiv" aria-hidden="true"></i> arXiv</a> \| <a href="https://github.com/momo1443/plug-and-play-verification"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a>
-
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><img src='images/World4Scorer.webp' alt="World4Scorer" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[**World4Scorer: Outcome-Grounded World Modeling for Autonomous Driving**](https://arxiv.org/pdf/2609.36438)
-
-Jieyuan Pei, Meiyi Lu, Sining Ang, Yubo Zhao, Zhangyi Hu, **Mingwei Xu**, Haokai Ding, Wei Li, Zihan You, Jianwei Zheng, Li Yu, Yifeng Pan, Ji Tao, Rongjunchen Zhang, Yan Wang \| <a href="https://arxiv.org/abs/2609.36438"><i class="ai ai-fw ai-arxiv" aria-hidden="true"></i> arXiv</a> \| <a href="https://github.com/World4Scorer/World4Scorer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a> \| <a href="https://world4scorer.github.io/"><i class="fas fa-fw fa-external-link-alt" aria-hidden="true"></i> Website</a>
-
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><img src='images/CogniLoad.png' alt="CogniLoad" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[**Do Large Language Models Suffer from Cognitive Overload? A Benchmark and Orchestration Framework**](https://doi.org/10.1007/978-981-92-3557-5_2)
-
-*ICIC 2026*
-
-
-Binghao Tu, Zengyi Yu, Sheng Jin, Yao Zhang, **Mingwei Xu**, Mingzi Zhang, Yilin Jiang, Xiaoqing Zhang, Jidong Weng, Xiaoyang Han \| <a href="https://doi.org/10.1007/978-981-92-3557-5_2"><i class="fas fa-fw fa-external-link-alt" aria-hidden="true"></i> Paper</a> \| <a href="https://cogniload.github.io/"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a>
 
 </div>
 </div>
@@ -121,6 +88,39 @@ Zijun Cui, Xiulong Liu, Hao Fang, **Mingwei Xu**, Jiageng Liu，Zexin Xu，Weigu
 
 
 Jianhua Li, Hui Yang, **Mingwei Xu**, Yiman Wu，Xiaokai Shou，Zhihui Huang，Yan Hao，Fangchao Wu，Weishuyi Ruan，Ying Zhang，Zhengzhe Cui，Yina Wei \| <a href="https://www.mdpi.com/1424-8220/26/1/211"><i class="fas fa-fw fa-external-link-alt" aria-hidden="true"></i> Paper</a> \| <a href="https://github.com/mxmw03/EEG_Functional_constipation"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a>
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><img src='images/CogniLoad.png' alt="CogniLoad" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[**Do Large Language Models Suffer from Cognitive Overload? A Benchmark and Orchestration Framework**](https://doi.org/10.1007/978-981-92-3557-5_2)
+
+*ICIC 2026*
+
+
+Binghao Tu, Zengyi Yu, Sheng Jin, Yao Zhang, **Mingwei Xu**, Mingzi Zhang, Yilin Jiang, Xiaoqing Zhang, Jidong Weng, Xiaoyang Han \| <a href="https://doi.org/10.1007/978-981-92-3557-5_2"><i class="fas fa-fw fa-external-link-alt" aria-hidden="true"></i> Paper</a> \| <a href="https://cogniload.github.io/"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a>
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><img src='images/SuperGlance.png' alt="SuperGlance overview and benchmark results" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[**SuperGlance: Driving at a Glance with a Vision-Language Model**](https://arxiv.org/pdf/2611.19138)
+
+Jieyuan Pei, Xin Yan, **Mingwei Xu**, Haiyi Zhang, Siyu Zou, Zhangyi Hu, Zhuoxuan Li, Yuguang Yang, Rongjunchen Zhang, Cheng Chi, Hui Xiong, Yan Wang \| <a href="https://arxiv.org/abs/2611.19138"><i class="ai ai-fw ai-arxiv" aria-hidden="true"></i> arXiv</a> \| <a href="https://github.com/GuobaPei/SuperGlance"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a> \| <a href="https://guobapei.github.io/SuperGlance/"><i class="fas fa-fw fa-external-link-alt" aria-hidden="true"></i> Website</a>
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><img src='images/World4Scorer.webp' alt="World4Scorer" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[**World4Scorer: Outcome-Grounded World Modeling for Autonomous Driving**](https://arxiv.org/pdf/2609.36438)
+
+Jieyuan Pei, Meiyi Lu, Sining Ang, Yubo Zhao, Zhangyi Hu, **Mingwei Xu**, Haokai Ding, Wei Li, Zihan You, Jianwei Zheng, Li Yu, Yifeng Pan, Ji Tao, Rongjunchen Zhang, Yan Wang \| <a href="https://arxiv.org/abs/2609.36438"><i class="ai ai-fw ai-arxiv" aria-hidden="true"></i> arXiv</a> \| <a href="https://github.com/World4Scorer/World4Scorer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a> \| <a href="https://world4scorer.github.io/"><i class="fas fa-fw fa-external-link-alt" aria-hidden="true"></i> Website</a>
 
 </div>
 </div>
