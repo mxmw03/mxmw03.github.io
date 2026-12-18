@@ -27,6 +27,7 @@ My research aims to build **AI agents** that continually acquire new skills and 
 
 
 # 🔥 News
+- *2026.12* 🎉: *May I Join? Designing Negotiable AI Assistance for Children's Creative Writing* is accepted by **CHI 2027**.
 - *2026.12* 🎉: *Plug-and-Play Verifier for Decoupling Process Reward in Stabilizing Long-Horizon Agentic Reasoning* is accepted by **ICLR 2027**.
 - *2026.11* 🎉: *HACI-I: Effects of a Human-AI Co-Intelligence Interaction Approach on Learning Outcomes, Metacognition and Higher-Order Thinking* is accepted by **AERA 2027 Annual Meeting**.
 - *2026.09* 🎉: *Do Joint Audio-Video Generation Models Understand Physics?* is accepted by **NeurIPS 2026**.
