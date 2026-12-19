@@ -174,5 +174,4 @@ Jieyuan Pei, Meiyi Lu, Sining Ang, Yubo Zhao, Zhangyi Hu, **Mingwei Xu**, Haokai
 - **Tools**: Git, Linux, Altium Designer, FSDP, vLLM, Adobe Illustrator, Latex, Github, Microsoft Office
 - **Platforms**: STM32, Raspberry Pi, Infineon TC264, Embedded Systems
 - **Languages**: Mandarin (native), English (fluent)
-- **Reviewer**: <span style="display: inline-block; vertical-align: top;">COLM, ICONIP, AIED, NeurIPS — 2026<br />
-  ICLR, RSS, CVPR — 2027</span>
+- **Reviewer**: COLM, ICONIP, AIED, NeurIPS — 2026 · ICLR, RSS, CVPR — 2027
