@@ -93,19 +93,6 @@ Jianhua Li, Hui Yang, **Mingwei Xu**, Yiman Wu，Xiaokai Shou，Zhihui Huang，Y
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><img src='images/CogniLoad.png' alt="CogniLoad" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[**Do Large Language Models Suffer from Cognitive Overload? A Benchmark and Orchestration Framework**](https://doi.org/10.1007/978-981-92-3557-5_2)
-
-*ICIC 2026*
-
-
-Binghao Tu, Zengyi Yu, Sheng Jin, Yao Zhang, **Mingwei Xu**, Mingzi Zhang, Yilin Jiang, Xiaoqing Zhang, Jidong Weng, Xiaoyang Han \| <a href="https://doi.org/10.1007/978-981-92-3557-5_2"><i class="fas fa-fw fa-external-link-alt" aria-hidden="true"></i> Paper</a> \| <a href="https://cogniload.github.io/"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a>
-
-</div>
-</div>
-
 <div class='paper-box'><div class='paper-box-image'><div><img src='images/SuperGlance.png' alt="SuperGlance overview and benchmark results" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
