@@ -35,6 +35,7 @@ My research aims to build **AI agents** that continually acquire new skills and 
 - *2026.08* 🎉: *Do Large Language Models Suffer from Cognitive Overload? A Benchmark and Orchestration Framework* is accepted by **ICIC 2026**.
 - *2026.05* 🎉: *Improve Reasoning Ability by Reinforcing Only from Positive Rollouts （POPO）* is accepted by **ICML 2026 Workshop DEMO**.
 - *2025.12* 🎉: [JCR Q2] *Task-Dependent Cortical Oscillatory Dynamics in Functional Constipation* is accepted by **Sensors**.
+{: .news-list tabindex="0" aria-label="News updates"}
 
 # 📖 Educations
 - *2025.09 - Present*, University of Washington, M.S. in Electrical and Computer Engineering, College of Electrical and Computer Engineering

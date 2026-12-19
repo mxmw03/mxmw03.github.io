@@ -113,6 +113,24 @@
     }
 }
 
+/* Keep the News list near its previous height as entries wrap on narrower screens. */
+.news-list {
+    max-height: clamp(16rem, calc(50rem - 36vw), 37rem);
+    overflow-y: auto;
+}
+
+.news-list:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: -2px;
+}
+
+@media print {
+    .news-list {
+        max-height: none;
+        overflow: visible;
+    }
+}
+
 $scroll_offset : 2em;
 h1:before, .anchor:before { 
     content: ''; 
