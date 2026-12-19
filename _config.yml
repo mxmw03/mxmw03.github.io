@@ -23,7 +23,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Mingwei Xu"
   avatar           : "images/web-app-manifest-512x512.png"
-  bio              : "University of Washington"
+  bio              :
   location         : "Seattle, USA"
   employer         :
   pubmed           : 

@@ -38,8 +38,27 @@ My research aims to build **AI agents** that continually acquire new skills and 
 {: .news-list tabindex="0" aria-label="News updates"}
 
 # 📖 Educations
-- *2025.09 - Present*, University of Washington, M.S. in Electrical and Computer Engineering, College of Electrical and Computer Engineering
-- *2021.09 - 2025.06*, Zhejiang University of Technology, B.S. in Automation, College of Information Engineering
+
+<ul class="education-list">
+  <li class="education-card">
+    <img class="education-logo" src="{{ '/images/zjut-emblem.jpg' | relative_url }}" alt="" width="1024" height="1004">
+    <div class="education-details">
+      <h3>Zhejiang University of Technology</h3>
+      <div class="education-degree">B.S. in Automation</div>
+      <div class="education-college">College of Information Engineering</div>
+    </div>
+    <span class="education-date">2021.09 – 2025.06</span>
+  </li>
+  <li class="education-card">
+    <img class="education-logo" src="{{ '/images/uw-block-w.png' | relative_url }}" alt="" width="450" height="303">
+    <div class="education-details">
+      <h3>University of Washington</h3>
+      <div class="education-degree">M.S. in Electrical and Computer Engineering</div>
+      <div class="education-college">College of Electrical and Computer Engineering</div>
+    </div>
+    <span class="education-date">2025.09 – Present</span>
+  </li>
+</ul>
 
 
 # 📝 Publications 
